@@ -10,7 +10,7 @@ import { CopyEmail } from "@/components/CopyEmail";
 export default function Contact() {
   return (
     <section id="contact" className="relative py-28 sm:py-36 overflow-hidden">
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 h-[360px] w-[640px] rounded-full bg-accent/10 blur-[120px]" />
+      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 h-[200px] w-[300px] sm:h-[360px] sm:w-[640px] rounded-full bg-accent/10 blur-[60px] sm:blur-[120px]" />
 
       <div className="relative mx-auto max-w-6xl px-6 sm:px-8">
         <motion.div

@@ -13,8 +13,8 @@ export default function Hero() {
       className="relative min-h-screen flex flex-col justify-center overflow-hidden pt-16"
     >
       <div className="absolute inset-0 bg-grid [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_40%,transparent_100%)]" />
-      <div className="absolute -top-40 left-1/2 -translate-x-1/2 h-[480px] w-[680px] rounded-full bg-accent/10 blur-[120px]" />
-      <div className="absolute top-40 right-0 h-[320px] w-[320px] rounded-full bg-accent-2/20 blur-[120px]" />
+      <div className="absolute -top-40 left-1/2 -translate-x-1/2 h-[260px] w-[300px] sm:h-[480px] sm:w-[680px] rounded-full bg-accent/10 blur-[60px] sm:blur-[120px]" />
+      <div className="absolute top-40 right-0 h-[160px] w-[160px] sm:h-[320px] sm:w-[320px] rounded-full bg-accent-2/20 blur-[60px] sm:blur-[120px]" />
 
       <div className="relative mx-auto max-w-6xl w-full px-6 sm:px-8">
         <motion.p

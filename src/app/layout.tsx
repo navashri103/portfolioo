@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 import CursorTrail from "@/components/CursorTrail";
 import "./globals.css";
@@ -23,6 +23,12 @@ export const metadata: Metadata = {
   title: "Navashri — Full Stack Developer",
   description:
     "Portfolio of Navashri, a full stack developer and B.Tech CSE student building real-world web applications with Python, FastAPI, and modern JavaScript.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0a0911",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({
